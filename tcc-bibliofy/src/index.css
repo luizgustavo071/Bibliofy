@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  
+  background: linear-gradient(180deg, #123386 0%, #081a4d 100%);
+  min-height: 100vh;
+  color: #ffffff;
+  overflow-x: hidden;
+}
